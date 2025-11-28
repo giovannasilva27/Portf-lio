@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu Portfólio</title>
+
+    <head>
+        <style>
+            body {
+                background-color: rgb(243, 188, 218);
+            }
+        </style>
+    </head>
+</head>
+
+<body>
+    <!--Isso é um comentário-->
+    <header class="container text-center">
+        <img src="img/avatar.jpg" class="rounded-circle" width="150" height="200" alt="Perfil da Giovanna">
+        <p class="lead" style="font-family: 'Times New Roman', serif;">Meu nome é Giovanna Silva </p>
+        <h1 class="mt-4" style="font-family: 'Times New Roman', serif;">Sobre mim</h1>
+        <p>Tenho 18 anos e estou cursando o Ensino Médio Técnico em Desenvolvimento de Sistemas,
+            tenho formação complementar também em Informática e Web Design.</p>
+        <p> Busco me tornar uma Profissional de Administração, unindo tecnologia e gestão.</p>
+        <p class="lead mt-4">Minhas habilidades:</p>
+        <div>
+            <p class="badge text-bg-secondary"> Lógica de Programação</p>
+            <p class="badge text-bg-secondary"> Proficiência em Pacotes Office / Softwares</p>
+            <p class="badge text-bg-secondary"> Fundamentos de Web Design</p>
+        </div>
+    </header>
+    <main class="container text-center mt-3">
+        <h2 style="font-family: 'Times New Roman'"> Meus Projetos</h2>
+        <div class="row mt-3">
+
+            <!--Projeto1-->
+            <div class="col-md-4">
+                <div class="card" style="width: 18rem">
+                    <img src="img/projeto1.png" class="card-img-top"
+                        alt="Imagem do projeto do p5.js sobre uma figura simples em formato de rosto">
+                    <div class="card-body">
+                        <h5 class="card-title"> P5.JS: Projeto de Desenho Digital</h5>
+                        <p class="card-text"> Um projeto feito no p5.js, uma ferramenta de programação visual.
+                            É um projeto de desenho digital usando formas geométricas e cores definidas no código. </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o Projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Projeto2-->
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem">
+                <img src="img/projeto2.png" class="card-img-top"
+                    alt="Imagem do projeto do  MIT App Inventor sobre um aplicativo sendo desenvolvido">
+                <h5 class="card-title"> MIT App Inventor: Aplicativo sendo Desenvolvido</h5>
+                <p class="card-text"> Esse projeto mostra um aplicativo sendo desenvolvido no MIT App Inventor.
+                    É basicamente a tela inicial de um aplicativo que exige login,
+                    com Layout simples e elementos organizado. </p>
+                <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja o
+                    Projeto</button>
+            </div>
+        </div>
+        </div>
+        </div>
+
+        <!--Projeto3-->
+        <div class="col-md-4">
+            <div class="card" style="width: 18rem">
+                <img src="img/projeto3.png" class="card-img-top"
+                    alt="Imagem do projeto do Scratch sobre uma Roleta Giratória Interativa">
+                <h5 class="card-title"> Scratch: Roleta Interativa </h5>
+                <p class="card-text"> Esse projeto é uma roleta interativa, feita para girar e sortear um número ou cor.
+                    A Roleta é dividiva em quatro partes, cada uma com uma cor diferente, e cada setor possui um número
+                    dentro.
+                </p>
+                <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja o
+                    Projeto</button>
+            </div>
+        </div>
+        </div>
+        </div>
+    </main>
+
+    <!--modal1-->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nosso Projeto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Um projeto feito no p5.js, uma ferramenta de programação visual.
+                        É um projeto de desenho digital usando formas geométricas e cores definidas no código.</p>
+                    <img src="img/projeto1.png" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://editor.p5js.org/gisilva/sketches/HV45ic57e"></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!--modal2-->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nosso Projeto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Esse projeto mostra um aplicativo sendo desenvolvido no MIT App Inventor.
+                        É basicamente a tela inicial de um aplicativo que exige login,
+                        com Layout simples e elementos organizado. </p>
+                    <img src="img/projeto2.png" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://gallery.appinventor.mit.edu/?galleryid=4b7ae685-3132-4571-9c26-cf566e8c79f7"></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--modal3-->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Nosso Projeto</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p> Esse projeto é uma roleta interativa, feita para girar e sortear um número ou cor.
+                        A Roleta é dividiva em quatro partes, cada uma com uma cor diferente, e cada setor possui um
+                        número dentro. </p>
+                    <img src="img/projeto3.png" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/1225899604"></a>
+                    <a href="https://scratch.mit.edu/projects/1225899604/editor"></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container text-center py-5">
+        <h2 style="font-family: 'Times New Roman', serif;"> Entre em contato</h2>
+        <div>
+            <p>giiovanna.silva27@gmail.com</p>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/giovannasilva27">https://github.com/giovannasilva27</a>
+            <p class="lead my-5"> &#169 2020-2025 Produzido por Giovanna Silva</p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
